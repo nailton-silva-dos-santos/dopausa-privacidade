@@ -51,7 +51,7 @@
   <li>suas configurações: apps e sites escolhidos, cota de tempo, horário de sono e modo de uso (seu celular ou celular do filho);</li>
   <li>o tempo de uso dos apps que você escolheu controlar e a contagem de bloqueios, para mostrar seus gráficos;</li>
   <li>as datas do ciclo de proteção;</li>
-  <li>um verificador da senha de bloqueio. A senha em si nunca é guardada: o app grava só um código derivado dela (Argon2id), cifrado com uma chave do Android Keystore;</li>
+  <li>um verificador da senha de bloqueio. A senha em si nunca é guardada: o app grava só um código derivado dela, protegido por criptografia do próprio Android;</li>
   <li>o último estado da assinatura informado pela Google Play.</li>
 </ul>
 <p>O backup automático do Android está desligado para o DopHealth. Nada disso vai para a nuvem nem para nós.</p>
@@ -76,7 +76,7 @@
 
 <h2>6. Conexões com a internet</h2>
 <ul>
-  <li><strong>Hora confiável:</strong> para que mudar o relógio do celular não encurte o ciclo, o app faz consultas simples a sites públicos (www.google.com, www.cloudflare.com e www.microsoft.com) e lê apenas a data e a hora da resposta. Nenhum dado seu é enviado. Como em qualquer acesso à internet, esses sites recebem o endereço IP da conexão, conforme as políticas de cada um.</li>
+  <li><strong>Hora confiável:</strong> para que mudar o relógio do celular não encurte o ciclo, o app faz consultas simples a sites públicos de grandes empresas de tecnologia e lê apenas a data e a hora da resposta. Nenhum dado seu é enviado. Como em qualquer acesso à internet, esses sites recebem o endereço IP da conexão, conforme as políticas de cada um.</li>
   <li><strong>Assinatura:</strong> a compra, a renovação e o cancelamento são feitos pela <strong>Google Play</strong>. Os dados de pagamento são tratados pelo Google conforme a <a href="https://policies.google.com/privacy?hl=pt-BR">Política de Privacidade do Google</a>. O DopHealth não vê o número do cartão e recebe da Play apenas se há uma assinatura ativa.</li>
   <li><strong>Faixa etária (Play Age Signals):</strong> na primeira abertura, o app pode perguntar à Google Play a faixa etária declarada da conta do aparelho. A resposta só serve para sugerir o modo de uso, que você sempre pode trocar, e não é guardada nem enviada a ninguém.</li>
 </ul>
@@ -92,7 +92,7 @@
 <p>Como os dados ficam só no seu celular, você os controla diretamente: pode ver e alterar as configurações no app e apagar tudo desinstalando o DopHealth ao fim do ciclo de proteção, ou limpando os dados do app nas Configurações do Android quando a proteção estiver destravada. Para dúvidas ou para exercer qualquer direito previsto no art. 18 da LGPD, escreva para <a href="mailto:profit.nailton@gmail.com">profit.nailton@gmail.com</a>.</p>
 
 <h2>10. Segurança</h2>
-<p>A senha é protegida por Argon2id e pela chave do Android Keystore, o app não guarda segredos no pacote instalado e as listas de bloqueio são conferidas por um código de integridade toda vez que o app inicia.</p>
+<p>Usamos medidas técnicas reconhecidas para proteger as informações guardadas no aparelho, como criptografia e verificação de integridade do app.</p>
 
 <h2>11. Mudanças nesta política</h2>
 <p>Se esta política mudar, a nova versão será publicada nesta página com a nova data. Mudanças importantes também serão avisadas dentro do app.</p>
