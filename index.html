@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DopHealth — Política de Privacidade</title>
+<meta name="description" content="Política de Privacidade do aplicativo DopHealth para Android.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<style>
+  :root { --fundo:#f4f9fd; --texto:#17303f; --suave:#4b6474; --azul:#9fd3f5; --azul-forte:#1f6f9f; --cartao:#ffffff; --borda:#d6e8f4; }
+  @media (prefers-color-scheme: dark) {
+    :root { --fundo:#101a22; --texto:#e4eef5; --suave:#a9bfcd; --azul:#9fd3f5; --azul-forte:#9fd3f5; --cartao:#17252f; --borda:#25394a; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--fundo); color:var(--texto); font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; overflow-wrap:anywhere; }
+  main { max-width:720px; margin:0 auto; padding:24px 16px 48px; }
+  header { text-align:center; margin-bottom:24px; }
+  header img { width:88px; height:88px; }
+  h1 { font-size:1.6rem; line-height:1.25; margin:8px 0 4px; }
+  h2 { font-size:1.15rem; margin:28px 0 8px; color:var(--azul-forte); }
+  .data { color:var(--suave); margin:0; }
+  .resumo { background:var(--cartao); border:1px solid var(--borda); border-left:6px solid var(--azul); border-radius:12px; padding:16px; }
+  .resumo p { margin:0; }
+  ul { padding-left:1.2em; }
+  li { margin:6px 0; }
+  a { color:var(--azul-forte); }
+  footer { margin-top:40px; color:var(--suave); font-size:.9rem; text-align:center; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <img src="logo.svg" alt="Logo do DopHealth: um cérebro unido a um relógio">
+  <h1>Política de Privacidade do DopHealth</h1>
+  <p class="data">Vigente desde 14 de dezembro de 2026</p>
+</header>
+
+<div class="resumo">
+  <p><strong>Resumo:</strong> o DopHealth funciona dentro do seu celular. Não temos servidor, não pedimos cadastro nem e-mail e não coletamos, vendemos ou compartilhamos seus dados. O que o app guarda fica só no aparelho e é apagado quando você o desinstala.</p>
+</div>
+
+<h2>1. Quem é o responsável</h2>
+<p>O DopHealth é desenvolvido por <strong>Nailton Silva</strong>, responsável pelo tratamento dos dados nos termos da Lei Geral de Proteção de Dados (Lei 13.709/2018, LGPD). Contato: <a href="mailto:profit.nailton@gmail.com">profit.nailton@gmail.com</a>.</p>
+
+<h2>2. O que o app faz</h2>
+<p>O DopHealth ajuda a controlar o tempo nas redes sociais, bloqueia sites de pornografia e de apostas e aplica um horário de sono escolhido por você, durante ciclos de proteção de 30 dias.</p>
+
+<h2>3. Dados guardados no seu celular</h2>
+<p>Ficam apenas no aparelho, em armazenamento do próprio app:</p>
+<ul>
+  <li>suas configurações: apps e sites escolhidos, cota de tempo, horário de sono e modo de uso (seu celular ou celular do filho);</li>
+  <li>o tempo de uso dos apps que você escolheu controlar e a contagem de bloqueios, para mostrar seus gráficos;</li>
+  <li>as datas do ciclo de proteção;</li>
+  <li>um verificador da senha de bloqueio. A senha em si nunca é guardada: o app grava só um código derivado dela (Argon2id), cifrado com uma chave do Android Keystore;</li>
+  <li>o último estado da assinatura informado pela Google Play.</li>
+</ul>
+<p>O backup automático do Android está desligado para o DopHealth. Nada disso vai para a nuvem nem para nós.</p>
+
+<h2>4. Serviço de Acessibilidade</h2>
+<p>O DopHealth usa a API de Acessibilidade do Android, com o seu consentimento, que você dá antes de ativá-la, para aplicar os bloqueios. O serviço:</p>
+<ul>
+  <li>identifica, pelo nome, qual app da lista está aberto. A lista inclui os apps que você escolheu, as redes controladas, os apps do horário de sono, os navegadores compatíveis, a tela inicial, as Configurações do sistema e o próprio DopHealth;</li>
+  <li>nos navegadores compatíveis, lê o endereço do site aberto, só para saber se ele deve ser bloqueado;</li>
+  <li>nas telas de Configurações, permissões e desinstalação, procura textos que mencionem o DopHealth, para impedir que a proteção seja desligada durante o ciclo.</li>
+</ul>
+<p>O serviço <strong>não recebe informações de apps fora dessa lista</strong>, como apps de banco, e-mail e mensagens. Ele não lê o que você digita, não grava a tela e não envia nada para fora do celular.</p>
+
+<h2>5. Outras permissões</h2>
+<ul>
+  <li><strong>Administrador do dispositivo:</strong> impede a desinstalação do DopHealth durante o ciclo de proteção. O app não usa nenhum outro recurso de administração (não apaga dados, não bloqueia a tela, não muda senhas do celular).</li>
+  <li><strong>Notificações:</strong> avisos silenciosos de fim de cota e de início do horário de sono.</li>
+  <li><strong>Alarmes exatos e início automático:</strong> fazem a cota e o horário de sono terminarem no minuto certo, também depois de reiniciar o celular.</li>
+  <li><strong>Exceção na otimização de bateria:</strong> evita que o sistema feche o app em segundo plano.</li>
+  <li><strong>Internet:</strong> usada só para conferir a hora e falar com a Google Play (itens 6 e 7).</li>
+</ul>
+
+<h2>6. Conexões com a internet</h2>
+<ul>
+  <li><strong>Hora confiável:</strong> para que mudar o relógio do celular não encurte o ciclo, o app faz consultas simples a sites públicos (www.google.com, www.cloudflare.com e www.microsoft.com) e lê apenas a data e a hora da resposta. Nenhum dado seu é enviado. Como em qualquer acesso à internet, esses sites recebem o endereço IP da conexão, conforme as políticas de cada um.</li>
+  <li><strong>Assinatura:</strong> a compra, a renovação e o cancelamento são feitos pela <strong>Google Play</strong>. Os dados de pagamento são tratados pelo Google conforme a <a href="https://policies.google.com/privacy?hl=pt-BR">Política de Privacidade do Google</a>. O DopHealth não vê o número do cartão e recebe da Play apenas se há uma assinatura ativa.</li>
+  <li><strong>Faixa etária (Play Age Signals):</strong> na primeira abertura, o app pode perguntar à Google Play a faixa etária declarada da conta do aparelho. A resposta só serve para sugerir o modo de uso, que você sempre pode trocar, e não é guardada nem enviada a ninguém.</li>
+</ul>
+<p>O DopHealth não tem anúncios, ferramentas de análise (analytics) nem envio automático de relatórios de falha.</p>
+
+<h2>7. Compartilhamento</h2>
+<p>Não vendemos, alugamos nem compartilhamos dados pessoais com ninguém, porque eles não saem do seu celular.</p>
+
+<h2>8. Crianças e adolescentes</h2>
+<p>No modo "celular do filho", quem configura o app é o pai, a mãe ou o responsável, que define a senha. Também nesse modo os dados ficam só no aparelho e não são enviados ao responsável nem a nós.</p>
+
+<h2>9. Seus direitos (LGPD)</h2>
+<p>Como os dados ficam só no seu celular, você os controla diretamente: pode ver e alterar as configurações no app e apagar tudo desinstalando o DopHealth ao fim do ciclo de proteção, ou limpando os dados do app nas Configurações do Android quando a proteção estiver destravada. Para dúvidas ou para exercer qualquer direito previsto no art. 18 da LGPD, escreva para <a href="mailto:profit.nailton@gmail.com">profit.nailton@gmail.com</a>.</p>
+
+<h2>10. Segurança</h2>
+<p>A senha é protegida por Argon2id e pela chave do Android Keystore, o app não guarda segredos no pacote instalado e as listas de bloqueio são conferidas por um código de integridade toda vez que o app inicia.</p>
+
+<h2>11. Mudanças nesta política</h2>
+<p>Se esta política mudar, a nova versão será publicada nesta página com a nova data. Mudanças importantes também serão avisadas dentro do app.</p>
+
+<footer>DopHealth · Política de Privacidade · 14/12/2026</footer>
+</main>
+</body>
+</html>
